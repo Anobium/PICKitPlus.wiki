@@ -52,8 +52,8 @@ the PKCMD-LX. See
 <a href="http://www.PICKitPlus.co.uk/Typesetter/index.php/Supported-Parts" class="link">the PICKitPlus web site</a>
 for an up-to-date list of supported devices.
 
-When selecting a part using the `-P` option (see
-<a href="pkcmd_lx_usage.md" class="link" title="PKCMD-LX Usage">PKCMD-LX Usage</a>),
+When selecting a part using the `-P` option (see ,
+[PKCMD-LX Usage](pkcmd_lx_usage.md) ).
 you can use the full name or short name.
 
 <div class="note" style="margin-left: 0.5in; margin-right: 0.5in;">
