@@ -6,7 +6,7 @@
 
 <div>
 
-### <span id="_pkcmd_lx_introduction"></span>PKCMD-LX Introduction
+### <span id="pkcmd_lx_introduction"></span>PKCMD-LX Introduction
 
 </div>
 
@@ -142,7 +142,7 @@ Installation is fairly straightforward.
 </div>
 
 See also:
-<a href="_pkcmd_lx_usage.html" class="link" title="PKCMD-LX Usage">PKCMD-LX Usage</a>
+<a href="pkcmd_lx_usage" class="link" title="PKCMD-LX Usage">PKCMD-LX Usage</a>
 
   
 

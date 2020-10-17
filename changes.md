@@ -6,7 +6,7 @@
 
 <div>
 
-<span id="_changes"></span>Changes
+<span id="changes"></span>Changes
 ----------------------------------
 
 </div>
@@ -62,7 +62,7 @@ Initial release of the web, xml, HTML, HTML5 and PDF Help for PICKitPlus
 </tr>
 <tr class="odd">
 <td style="text-align: center;"><p>2020-10-17<br />
-09:53:32 GMT Summer Time</p></td>
+10:23:22 GMT Summer Time</p></td>
 </tr>
 <tr class="even">
 <td style="text-align: center;"><p>Master ToC information</p></td>

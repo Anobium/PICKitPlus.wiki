@@ -6,7 +6,7 @@
 
 <div>
 
-<span id="_introducing_pickitplus"></span>Introducing PICKitPlus
+<span id="introducing_pickitplus"></span>Introducing PICKitPlus
 ----------------------------------------------------------------
 
 </div>

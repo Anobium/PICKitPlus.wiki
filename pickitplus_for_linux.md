@@ -6,7 +6,7 @@
 
 <div>
 
-<span id="_pickitplus_for_linux"></span>PICKitPlus for Linux
+<span id="pickitplus_for_linux"></span>PICKitPlus for Linux
 ------------------------------------------------------------
 
 </div>
@@ -25,7 +25,7 @@ PKCMD-LX provides the best experience for the Linux user, developers and
 the professional developer community.
 
 PKCMD-LX uses a Linux AppImage for ease of installation and use. See
-<a href="_pkcmd_lx_introduction.html" class="link" title="PKCMD-LX Introduction">supported Linux distributions</a>
+<a href="pkcmd_lx_introduction" class="link" title="PKCMD-LX Introduction">supported Linux distributions</a>
 
 We provide one year software support/software maintenance from the date
 of purchase, this support/software maintenance can be extended each

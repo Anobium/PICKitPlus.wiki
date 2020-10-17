@@ -6,7 +6,7 @@
 
 <div>
 
-<span id="_maintenance"></span>Maintenance
+<span id="maintenance"></span>Maintenance
 ------------------------------------------
 
 </div>

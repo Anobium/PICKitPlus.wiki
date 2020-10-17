@@ -6,7 +6,7 @@
 
 <div>
 
-### <span id="_pkcmd_lx_usage"></span>PKCMD-LX Usage
+### <span id="pkcmd_lx_usage"></span>PKCMD-LX Usage
 
 </div>
 

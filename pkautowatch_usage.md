@@ -6,7 +6,7 @@
 
 <div>
 
-### <span id="_pkautowatch_usage"></span>PKAutoWatch Usage
+### <span id="pkautowatch_usage"></span>PKAutoWatch Usage
 
 </div>
 
