@@ -1231,8 +1231,8 @@ solution:
 
   
   
-*RAR file* \[Stuart add some words about the contents and that this is
-they should just unpack every time they get an update)
+*RAR file* 
+\\[Stuart add some words about the contents and that this is they should just unpack every time they get an update)
 
 </div>
 
@@ -1240,7 +1240,8 @@ they should just unpack every time they get an update)
 
   
   
-*AppImage* \[Stuart add some words about selecting the correct image)
+*AppImage* 
+\\[Stuart add some words about selecting the correct image)
 
 </div>
 
@@ -1248,8 +1249,8 @@ they should just unpack every time they get an update)
 
   
   
-*PKPlusDeviceFile.dat file* \[Stuart add some words about what to do if
-they want to update just this)
+*PKPlusDeviceFile.dat file* 
+\\[Stuart add some words about what to do if they want to update just this)
 
 </div>
 
