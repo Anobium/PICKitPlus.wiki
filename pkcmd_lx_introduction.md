@@ -52,11 +52,10 @@ the PKCMD-LX. See
 <a href="http://www.PICKitPlus.co.uk/Typesetter/index.php/Supported-Parts" class="link">the PICKitPlus web site</a>
 for an up-to-date list of supported devices.
 
-When selecting a part using the `-P` option see , [[PKCMD-LX Usage|pkcmd_lx_usage.md]] .
-you can use the full name or short name.
+When selecting a part using the `-P` option see , [[pkcmd_lx_usage.md|PKCMD-LX Usage]].
 
-If your pages are rendered with Markdown, the link syntax is [Link Text](full-URL-of-wiki-page).
-With MediaWiki syntax, the link syntax is [[Link Text|nameofwikipage]].
+
+
 
 <div class="note" style="margin-left: 0.5in; margin-right: 0.5in;">
 
