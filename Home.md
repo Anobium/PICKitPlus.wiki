@@ -14,6 +14,8 @@
 
 ### <span class="firstname">The PICKitPlus @ 2020</span>
 
+These are the 
+
 </div>
 
 </div>
