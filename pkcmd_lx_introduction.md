@@ -52,7 +52,7 @@ the PKCMD-LX. See
 <a href="http://www.PICKitPlus.co.uk/Typesetter/index.php/Supported-Parts" class="link">the PICKitPlus web site</a>
 for an up-to-date list of supported devices.
 
-When selecting a part using the `-P` option see , [[pkcmd_lx_usage.md|nameofwikipage]].
+When selecting a part using the `-P` option see , [[pkcmd_lx_usage|nameofwikipage]].
 
 
 
