@@ -62,14 +62,14 @@ Initial release of the web, xml, HTML, HTML5 and PDF Help for PICKitPlus
 </tr>
 <tr class="odd">
 <td style="text-align: center;"><p>2020-10-17<br />
-11:03:02 GMT Summer Time</p></td>
+11:43:58 GMT Summer Time</p></td>
 </tr>
 <tr class="even">
 <td style="text-align: center;"><p>Master ToC information</p></td>
 </tr>
 <tr class="odd">
-<td style="text-align: center;"><p>2020-10-15<br />
-09:37:53 GMT Summer Time</p></td>
+<td style="text-align: center;"><p>2020-10-17<br />
+11:43:48 GMT Summer Time</p></td>
 </tr>
 </tbody>
 </table>

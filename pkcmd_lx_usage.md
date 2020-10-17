@@ -507,7 +507,4 @@ change the BandGap value. Select the desired BandGap by reselecting
 And…​ quotes can be used around the argument; and it can optionally be
 separated from the switch by a space. This is a universal rule.
 
-This is the maintenance section of the Help file. Please refer the
-sub-sections for details using the contents/folder view.
-
 </div>
