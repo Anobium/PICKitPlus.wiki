@@ -14,7 +14,9 @@
 
 ### <span class="firstname">The PICKitPlus @ 2020</span>
 
-These are the 
+The PICKitPlus team provides licensed software that interface with IoT devices.  We want to enable you to easily program, read and verify your projects code when using microcontrollers and EEPROMs. We also design and manufacture hardware like LCD controllers and sensors that make development easier.
+
+The sidebar shows the wiki documents.
 
 </div>
 
