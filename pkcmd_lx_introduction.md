@@ -143,7 +143,7 @@ Installation is fairly straightforward.
 </div>
 
 See also:
-<a href="pkcmd_lx_usage.md" class="link" title="PKCMD-LX Usage">PKCMD-LX Usage</a>
+<a href="pkcmd_lx_usage" class="link" title="PKCMD-LX Usage">PKCMD-LX Usage</a>
 
 
 
