@@ -6,7 +6,7 @@
 
 <div>
 
-### <span id="pkcmd_lx_introduction"></span>PKCMD-LX Introduction
+### <span id="_pkcmd_lx_introduction"></span>PKCMD-LX Introduction
 
 </div>
 
@@ -29,7 +29,7 @@ where batch/script files or custom-controlled software is desired.
 
 The PKCMD-LX executable requires the "PKPlusDeviceFile.dat" file for
 execution. This file should be kept in the same directory as the
-executable AppImage.
+executable AppImage.  
 
 <div class="note" style="margin-left: 0.5in; margin-right: 0.5in;">
 
@@ -53,7 +53,7 @@ the PKCMD-LX. See
 for an up-to-date list of supported devices.
 
 When selecting a part using the `-P` option (see
-<a href="pkcmd_lx_usage" class="link" title="PKCMD-LX Usage">PKCMD-LX Usage</a>),
+<a href="_pkcmd_lx_usage.html" class="link" title="PKCMD-LX Usage">PKCMD-LX Usage</a>),
 you can use the full name or short name.
 
 <div class="note" style="margin-left: 0.5in; margin-right: 0.5in;">
@@ -64,8 +64,8 @@ you can use the full name or short name.
 
 </div>
 
-
-
+  
+  
 
 <span class="strong">**System Requirements**</span>
 
@@ -90,8 +90,8 @@ It should work on all flavours, within specified limits:
 
 </div>
 
-
-
+  
+  
 
 <span class="strong">**Supported Linux Distributions**</span>
 
@@ -118,8 +118,8 @@ A compatibility-test program is available free of charge on our website.
 Potential users can download and run that, to see if the full product is
 compatible with their system.
 
-
-
+  
+  
 
 <span class="strong">**Installation**</span>
 
@@ -142,9 +142,9 @@ Installation is fairly straightforward.
 </div>
 
 See also:
-<a href="pkcmd_lx_usage" class="link" title="PKCMD-LX Usage">PKCMD-LX Usage</a>
+<a href="_pkcmd_lx_usage.html" class="link" title="PKCMD-LX Usage">PKCMD-LX Usage</a>
 
-
+  
 
 <div class="note" style="margin-left: 0.5in; margin-right: 0.5in;">
 
@@ -169,8 +169,8 @@ groupname argument. Examples:
 If in doubt, simply give it your username (to give you access) or the
 `:users` group (to give all users access).
 
-
-
+  
+  
 
 <span class="strong">**AppImage**</span>
 
@@ -182,17 +182,17 @@ systems, e.g., Ubuntu, Debian, openSUSE, RHEL, CentOS, Fedora etc.  
 
 The PICKitPlus AppImage comes with all dependencies that cannot be
 assumed to be part of each target system in a recent enough version and
-will run on most Linux distributions without further modifications.  
+will run on most Linux distributions without further modifications.    
 
 Almost all major distributions are compatible with AppImages, without
 requiring the user to make modifications to the base system.   AppImages
 are portable. You can place the AppImage on a USB flash drive and run it
-from there, on any machine, if you wish.  
-
+from there, on any machine, if you wish.    
+  
 To summarise:  AppImages provide an easy and unified user experience
 that is simple to install and use.
 
-
-
+  
+  
 
 </div>

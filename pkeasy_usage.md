@@ -6,7 +6,7 @@
 
 <div>
 
-### <span id="pkeasy_usage"></span>PKEasy Usage
+### <span id="_pkeasy_usage"></span>PKEasy Usage
 
 </div>
 
@@ -22,7 +22,7 @@ below.   Its controls are listed in the following sections.  For more
 information on how to install and use the PKEasy application, see PKEasy
 Getting Started.
 
-
+  
 
 <div class="informalfigure">
 
@@ -34,8 +34,8 @@ Getting Started.
 
 </div>
 
-
-
+  
+  
 <span class="strong">**Menu Bar**</span>
 
 The menu bar selects various functions of PKEasy application.   A
@@ -81,8 +81,8 @@ A summary of icons are:
 
 </div>
 
-
-
+  
+  
 <span class="strong">**Essential use of PKEasy**</span>
 
 Using PKEasy is very simple. The following graphic shows the key seven
@@ -93,10 +93,10 @@ step process.
 1.  Select a programmer to use.  This could be a PICkit2, PICkit3 or a
     Microchip Programmer-on-boards
 2.  Select a source HEX file
-3.  Select a target part/microcontroller PIC
-    3a. You can select manually
+3.  Select a target part/microcontroller PIC  
+    3a. You can select manually  
     3b. You can select from your recently used part/microcontroller
-    PIC.
+    PIC.  
 4.  You can use the 'Magic Wand'.  This will auto-detect the
     part/microcontroller PIC.   Some families which cannot be
     auto-detected (such as Baseline) and you will have to select
@@ -118,12 +118,12 @@ step process.
 
 </div>
 
-
-
+  
+  
 <span class="strong">**Log Window**</span>
 
-
-
+  
+  
 <span class="strong">**Additional PKEasy Controls**</span>
 
 </div>

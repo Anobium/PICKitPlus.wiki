@@ -6,7 +6,7 @@
 
 <div>
 
-### <span id="pickitplus_gui"></span>PICKitPlus GUI
+### <span id="_pickitplus_gui"></span>PICKitPlus GUI
 
 </div>
 

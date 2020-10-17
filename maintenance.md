@@ -6,7 +6,7 @@
 
 <div>
 
-<span id="maintenance"></span>Maintenance
+<span id="_maintenance"></span>Maintenance
 ------------------------------------------
 
 </div>
@@ -19,7 +19,7 @@
 
 These insights apply to both PKCMD (Windows) and PKCMD-LX (Linux).
 
-
+  
 
 <span class="strong">**Solution Architecture:**</span>
 
@@ -34,8 +34,8 @@ These components are key for a complete solution:
 
 </div>
 
-
-
+  
+  
 <span class="emphasis">*Archive file*</span>
 
 PKCMD (Windows) comes as a RAR file containing an installer. To install,
@@ -46,8 +46,8 @@ your current AppImage and DAT files with the new ones from the archive.
 Then, ensure that the AppImage has the executable permission (using
 `chmod +x /path/to/appimage`)
 
-
-
+  
+  
 
 <span class="emphasis">*AppImage*</span>
 
@@ -64,8 +64,8 @@ If all else fails, try running one of the AppImages (after giving it the
 executable permission with `chmod`). If you get an error about it not
 being a valid executable, then it’s the wrong one.
 
-
-
+  
+  
 <span class="emphasis">*PKPlusDeviceFile.dat file*</span>
 
 To update just the DAT file, simply replace your existing file with the
@@ -74,8 +74,8 @@ new one.
 The DAT file must be located alongside your PKCMD exe (Windows) or
 PKCMD-LX AppImage (Linux).
 
-
-
+  
+  
 <span class="emphasis">*ini Files*</span>
 
 PKCMD (Windows) has an `.ini` file, which you may modify if desired.
@@ -83,8 +83,8 @@ PKCMD (Windows) has an `.ini` file, which you may modify if desired.
 PKCMD-LX (Linux) does not currently use a configuration file of any
 sort.
 
-
-
+  
+  
 <span class="strong">**Software Updates**</span>
 
 We provide one year of software support/maintenance from the date of
