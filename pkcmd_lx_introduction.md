@@ -53,7 +53,7 @@ the PKCMD-LX. See
 for an up-to-date list of supported devices.
 
 When selecting a part using the `-P` option (see
-<a href="pkcmd_lx_usage.html" class="link" title="PKCMD-LX Usage">PKCMD-LX Usage</a>),
+<a href="pkcmd_lx_usage.md" class="link" title="PKCMD-LX Usage">PKCMD-LX Usage</a>),
 you can use the full name or short name.
 
 <div class="note" style="margin-left: 0.5in; margin-right: 0.5in;">
@@ -142,7 +142,7 @@ Installation is fairly straightforward.
 </div>
 
 See also:
-<a href="pkcmd_lx_usage.html" class="link" title="PKCMD-LX Usage">PKCMD-LX Usage</a>
+<a href="pkcmd_lx_usage.md" class="link" title="PKCMD-LX Usage">PKCMD-LX Usage</a>
 
 
 
