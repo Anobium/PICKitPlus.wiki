@@ -6,7 +6,7 @@
 
 <div>
 
-<span id="_introducing_pickitplus"></span>Introducing PICKitPlus
+<span id="introducing_pickitplus"></span>Introducing PICKitPlus
 ----------------------------------------------------------------
 
 </div>
@@ -37,7 +37,7 @@ and support our solutions from the UK.   We operate UK business hours,
 but, to fulfill the needs of the global customers we are often available
 out of hours.
 
-  
+
 
 <span class="strong">**PICKitPlus portfolio of applications**</span>
 
@@ -49,7 +49,7 @@ database  -  we license per named user, the license includes one year of
 application support and we also provide free updates to the parts
 database as we add more parts.
 
-  
+
 
 <span class="strong">**Contacting the PICKitPlus development
 team**</span>

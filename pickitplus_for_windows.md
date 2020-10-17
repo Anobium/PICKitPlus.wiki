@@ -6,7 +6,7 @@
 
 <div>
 
-<span id="_pickitplus_for_windows"></span>PICKitPlus for Windows
+<span id="pickitplus_for_windows"></span>PICKitPlus for Windows
 ----------------------------------------------------------------
 
 </div>

@@ -6,7 +6,7 @@
 
 <div>
 
-<span id="_changes"></span>Changes
+<span id="changes"></span>Changes
 ----------------------------------
 
 </div>
@@ -17,33 +17,33 @@
 
 <span class="strong">**October 2020 Release**</span>
 
-  
+
 
 <div class="variablelist">
 
-<span class="term"><span class="strong">**Changes in this release**</span></span>  
+<span class="term"><span class="strong">**Changes in this release**</span></span>
 Initial release of the web, xml, HTML, HTML5 and PDF Help for PICKitPlus
 
 </div>
 
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 <div class="informaltable">
 
@@ -62,7 +62,7 @@ Initial release of the web, xml, HTML, HTML5 and PDF Help for PICKitPlus
 </tr>
 <tr class="odd">
 <td style="text-align: center;"><p>2020-10-17<br />
-09:12:47 GMT Summer Time</p></td>
+09:15:00 GMT Summer Time</p></td>
 </tr>
 <tr class="even">
 <td style="text-align: center;"><p>Master ToC information</p></td>

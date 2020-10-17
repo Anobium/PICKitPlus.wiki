@@ -6,7 +6,7 @@
 
 <div>
 
-### <span id="_pkcmd_lx_usage"></span>PKCMD-LX Usage
+### <span id="pkcmd_lx_usage"></span>PKCMD-LX Usage
 
 </div>
 
@@ -17,12 +17,12 @@
 <span class="strong">**Introduction**</span>
 
 These are usage instructions.  We assume a PICkit programmer and you are
-using the programmer as the power source.    
-  
+using the programmer as the power source.  
+
 In the examples below substitute %chipname% with the name of your target
 chip, and substitute %Filename% with the path and filename of your hex
-file.    
-  
+file.  
+
 To program all memory regions (except userids) and leave 5v on from the
 PICkit programmer:
 
@@ -49,11 +49,11 @@ using external power:
      -p%ChipModel% -f%FileName% -mpc
 ```
 
-  
-  
 
-<span class="strong">**Commands**</span>  
-  
+
+
+<span class="strong">**Commands**</span>
+
 
 <div class="informaltable">
 
@@ -438,10 +438,10 @@ Example 2. Enable power to support programming using the default operating volta
 
 </div>
 
-  
-  
-<span class="strong">**Application Errorlevels**</span>  
-  
+
+
+<span class="strong">**Application Errorlevels**</span>
+
 
 <div class="informaltable">
 
@@ -471,8 +471,8 @@ Example 2. Enable power to support programming using the default operating volta
 
 </div>
 
-  
-  
+
+
 <span class="strong">**Dump file**</span>
 
 In the event of a crash, a dumpfile will be created at `~/.pkcmd.dump`,
@@ -481,8 +481,8 @@ This can be used to diagnose issues and you may be requested to send the
 dumpfile to the development team to assist in the root cause analysis of
 the issue.  
 
-  
-  
+
+
 <span class="strong">**General Guidelines**</span>
 
 When using this executable a parameter is either a standalone flag or a

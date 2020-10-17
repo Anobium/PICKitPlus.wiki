@@ -6,7 +6,7 @@
 
 <div>
 
-### <span id="_pkcmd_usage"></span>PKCMD Usage
+### <span id="pickitplus_gui"></span>PICKitPlus GUI
 
 </div>
 
