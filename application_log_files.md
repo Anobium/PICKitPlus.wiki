@@ -15,12 +15,12 @@
 
 </div>
 
-The PICKitPlus for PKCMD-LX, PKCMD-PI or PKCMD-PHAT create logs file
-that can bu used to aid issue resolution by the PICKitPlus development
+PICKitPlus for PKCMD-LX, PKCMD-PI or PKCMD-PHAT create logs file that
+can bu used to aid issue resolution by the PICKitPlus development
 team.  
 
-If you are asked to provide the log files please use the following
-method:
+If you are asked to provide the log files please use one of the
+following methods:
 
 <div class="orderedlist">
 
@@ -36,8 +36,7 @@ method:
     mv ~/.pkcmd-lx.dump ~/pkcmd-lx.dump
     ```
 
-2.  Or, alternatively. Use cp to copy the file rather than moving
-    (renaming).
+2.  Use cp to copy the file rather than moving (renaming).
 
     ``` literallayout
     cp ~/.pkcmd-lx.log .pkcmd-lx.log
@@ -46,7 +45,7 @@ method:
 
 </div>
 
-Then, when requested by the PICKitPlus development team send these
+Then, when requested by the PICKitPlus development team send these log
 files.
 
 </div>
