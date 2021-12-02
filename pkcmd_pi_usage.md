@@ -549,6 +549,7 @@ correct way is to pass them as two independent strings without spaces.
 An QtProcess example follows:
 
 ``` screen
+    # Thank you to Guillermo Molina for this example
     def start_process(self):
                 self.p = QProcess()
                 self.p.readyReadStandardOutput.connect(self.handle_stdout)
