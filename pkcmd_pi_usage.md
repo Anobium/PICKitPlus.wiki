@@ -52,6 +52,16 @@ using external power:
   
   
 
+<div class="warning" style="margin-left: 0.5in; margin-right: 0.5in;">
+
+### Warning
+
+When you specify switches using the long switch format as-in
+`--program  pec` a space is mandatory, but in the short version as-in
+`-mpec` or `-m pec` this operates with or without space.
+
+</div>
+
 <span class="strong">**Commands**</span>  
   
 
@@ -511,7 +521,7 @@ the issue.  
   
 <span class="strong">**General Guidelines**</span>
 
-When using this executable a parameter is either a standalone flag or a
+When using the executable a parameter is either a standalone flag or a
 key/value pair.
 
 For `-m` and `-g` there is no default. You must specify memory region.
@@ -538,13 +548,14 @@ separated from the switch by a space. This is a universal rule.
 <span class="strong">**Integration**</span>
 
 When integrating this executable with other applications the following
-details are a working example.
+details will provide help.   This is a working example from Guillermo
+Molina.
 
-PKCMD-PI Problem when running inside pyqt5 / QtProcess application.
-
-Passing a string list of parameters to the QProcess with the switch and
-corresponding parameter in one string with space between them, the
-correct way is to pass them as two independent strings without spaces.
+In the example show below:  PKCMD-PI is running inside a pyqt5 /
+QtProcess application.   To pass a string list of parameters to the
+QProcess and corresponding values in one string with space between them
+does not work, the correct way is to pass the parameter and the value as
+two independent strings without any spaces.
 
 An QtProcess example follows:
 
