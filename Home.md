@@ -12,7 +12,7 @@
 
 <div class="author">
 
-### <span class="firstname">The PICKitPlus @ 2023</span>
+### <span class="firstname">PICKitPlus @ 2023</span>
 
 </div>
 
